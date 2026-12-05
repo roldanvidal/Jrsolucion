@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="NEXUS AI: análisis de datos y apoyo a decisiones">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>NEXUS AI</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="mark">N</div><div><b>NEXUS AI</b><small>Centro inteligente de análisis</small></div></div>
+  <span class="status"><i></i> Modo local</span>
+</header>
+<main>
+<section class="hero">
+  <p class="eyebrow">INTELIGENCIA · ANÁLISIS · DECISIONES</p>
+  <h1>Convierte datos en<br><span>decisiones mejores.</span></h1>
+  <p class="sub">Carga información, define un objetivo y obtén un análisis estructurado con propuestas, riesgos y próximos pasos.</p>
+</section>
+<section class="panel">
+  <div class="section-head"><div><h2>1. Añadir información</h2><p>Admite TXT, CSV, JSON y texto pegado.</p></div><label class="file-btn">＋ Elegir archivo<input id="file" type="file" accept=".txt,.csv,.json,.md,.log"></label></div>
+  <textarea id="data" placeholder="Pega aquí tus datos, una descripción del problema, una tabla o un informe…"></textarea>
+  <div class="row"><span id="fileName" class="muted">Ningún archivo seleccionado</span><button class="ghost" id="clear">Limpiar</button></div>
+</section>
+<section class="panel">
+  <h2>2. ¿Qué quieres conseguir?</h2>
+  <input id="goal" class="goal" placeholder="Ej. Reducir costes, detectar tendencias, elegir la mejor opción…">
+  <div class="chips">
+    <button class="chip" data-goal="Resume la información y destaca lo importante">Resumir</button>
+    <button class="chip" data-goal="Detecta errores, anomalías y riesgos">Detectar problemas</button>
+    <button class="chip" data-goal="Compara alternativas y recomienda la mejor">Comparar opciones</button>
+    <button class="chip" data-goal="Busca patrones, tendencias y oportunidades">Encontrar patrones</button>
+  </div>
+  <div class="mode-box">
+    <h3>3. Motor de análisis</h3>
+    <div class="mode-options">
+      <label><input type="radio" name="engine" value="local" checked> <span><b>Local</b><small>Privado · Sin conexión</small></span></label>
+      <label><input type="radio" name="engine" value="online"> <span><b>OpenAI avanzado</b><small>Razonamiento ampliado · Internet</small></span></label>
+    </div>
+    <label class="consent"><input type="checkbox" id="consent"> Autorizo enviar el texto y el objetivo de este análisis al servicio de IA para procesarlos. Entiendo que se transmitirá información fuera de la tablet.</label>
+    <p id="engineNote" class="hint">Modo local: el análisis se realiza en esta tablet y no se envían los datos.</p>
+  </div>
+  <button id="analyze" class="primary">✦ Analizar y proponer soluciones</button>
+</section>
+<section id="results" class="panel results hidden">
+  <div class="section-head"><div><h2>Informe de análisis</h2><p id="resultMeta"></p></div><button id="export" class="ghost">Exportar .txt</button></div>
+  <div id="report"></div>
+</section>
+<section class="panel">
+  <h2>Capacidades y límites</h2>
+  <div class="feature"><b>✓ Análisis local</b><span>Estadísticas básicas, estructura de tablas, palabras clave, valores atípicos sencillos y revisión heurística.</span></div>
+  <div class="feature"><b>＋ IA avanzada opcional</b><span>Para razonamiento profundo, conecta más adelante un servicio de IA mediante un backend seguro. No introduzcas claves secretas en esta aplicación.</span></div>
+  <div class="feature"><b>! Validación humana</b><span>Las recomendaciones son apoyo a la decisión, no sustituyen la revisión profesional en asuntos médicos, legales, financieros o de seguridad.</span></div>
+</section>
+</main>
+<footer>NEXUS AI · Prototipo funcional local · Versión 0.1</footer>
+<script src="app.js"></script>
+</body></html>
